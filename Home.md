@@ -14,7 +14,6 @@ The Fundiuno I/O Expansion is an Arduino Uno shield that goes over the Arduino, 
 
 ## HC-06 Bluetooth Chip on Fundiuno PCB
 
-
 The HC-06 Bluetooth chip is an SPP Bluetooth chip that can only function as a slave, which is all that is needed for this project. The advantage to using the HC-06 on the Funduino PCB is that the PCB, in combination with the shield, will take care of all the pin connections that are needed to be made. Due to this no manual pin assignments or controls are needed, making working with the chip even easier. After the chip is placed into the shield it will function on its own due to the default settings on the chip. These default settings that would normally need to be changed are the baud rate, which is 9600, the channel. Due to using only one Bluetooth chip I don't need to change the channel as it is normally used to pair it to another dedicated Bluetooth chip but my computer can handle this for me. The baud rate also doesn't need to be changed, as it is enough for what this project needs to accomplish.
 
 # Serial Port Protocol
