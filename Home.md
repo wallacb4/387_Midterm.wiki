@@ -4,6 +4,7 @@ The goal of the midterm project was to take a micro-controller, such as an Ardui
 # Hardware Used
 
 ## Arduino Uno
+![](https://github.com/wallacb4/387_Midterm/blob/master/Arduino_Uno.png)
 
 The micro-controller of choice for this project was the Arduino Uno and this was due to many deciding factors, these factors include: familiarity with micro-controller, ease of programming, testing and use, plenty of power to run program, and dedicated hardware to work with the Arduino Uno and Bluetooth chips. The Arduino Uno is more than powerful enough for this project, both from a clock speed perspective and from a number of I/O pins. For this all that is needed is pins 0 and 1 which are reserved for TX and RX in the Arduino Uno's built in serial port, as the HC-06 chip used utilizes SPP(Serial Port Protocol) which is gone into more detail below. In addition to the ability to just use the dedicated TX and RX pins the Arduino Uno has plenty of supporting hardware to make integrating with a Bluetooth chip easier, and some of that hardware was used here. These two reasons were why the basic Arduino Uno was chosen.
 
