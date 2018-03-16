@@ -1,0 +1,2 @@
+# Personal Work / Added Value
+When it came to the project I did very little when it came to the hardware configuration or design as the shield and PCB that the HC-06 is attached to did all the connections for me. In contrast to this, the program that is running on the Arduino Uno was made solely by myself, as I was not able to find any tutorials or information that could work with the shield that I was using. Due to this I manually worked out the method needed to read the data sent to the Bluetooth chip and how to read and use the ASCII value within logic tests.
